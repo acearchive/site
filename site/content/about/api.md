@@ -40,7 +40,9 @@ Ace Archive uses the [Schema.org](https://schema.org/) vocabulary to describe
 items in the collection. The specific properties we use are not currently
 considered stable API. Additionally, because two semantically identical JSON-LD
 documents can be structured very differently, the exact JSON representation of
-this metadata isn't guaranteed to be stable.
+this metadata isn't guaranteed to be stable. It is recommended that you use a
+[JSON-LD library](https://json-ld.org/#developers) rather than parse the JSON
+yourself.
 
 You may notice some some URIs in the JSON-LD graph end with a `#this` fragment.
 This distinguishes **real-world objects** from **web pages**. For example, take
